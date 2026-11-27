@@ -1,4 +1,4 @@
-# Sou o Arthur Reis
+# Arthur Reis
 
 Estudante de **Análise e Desenvolvimento de Sistemas** na **UNIP**, focado em desenvolvimento com **C# e .NET**.
 Gosto de construir sistemas completos: da modelagem do banco até a tela que o usuário usa.
