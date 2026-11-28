@@ -3,6 +3,8 @@
 Estudante de **Análise e Desenvolvimento de Sistemas** na **UNIP**, focado em desenvolvimento com **C# e .NET**.
 Gosto de construir sistemas completos: da modelagem do banco até a tela que o usuário usa.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arthur%20Reis-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arthur-reis-9107b1427)
+
 ## 🛠️ Tecnologias
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
@@ -32,3 +34,7 @@ Repositório onde desenvolvi as versões desktop e web do projeto, com a documen
 
 - 🎓 Cursando Análise e Desenvolvimento de Sistemas
 - 🌱 Aprofundando em ASP.NET Core, APIs REST e bancos de dados na nuvem
+
+## 📫 Contato
+
+- LinkedIn: [linkedin.com/in/arthur-reis-9107b1427](https://www.linkedin.com/in/arthur-reis-9107b1427)
