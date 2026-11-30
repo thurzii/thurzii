@@ -27,8 +27,7 @@ Projeto em grupo: uma plataforma de cursos online em **três versões** (desktop
 - Gamificação: XP, níveis e conquistas ao concluir aulas
 - Modelagem UML com casos de uso e 14 diagramas de sequência
 
-### [PIM-4](https://github.com/thurzii/PIM-4)
-Repositório onde desenvolvi as versões desktop e web do projeto, com a documentação e a rastreabilidade de cada diagrama de sequência até o código.
+
 
 ## 📈 No momento
 
